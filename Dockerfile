@@ -1,8 +1,8 @@
 FROM tomcat:jre25-temurin-noble
 
-RUN mkdir app
+WORKDIR app
 
-COPY target/*.jar app/app.jar
+COPY target/*.jar app.jar
 
 EXPOSE 8080
 
