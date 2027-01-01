@@ -22,7 +22,7 @@ pipeline{
         stage("container"){
             steps{
                 sh '''
-                    docker compose -f docker.prod.yml up -d
+                    docker-compose -f docker.prod.yml up -d
                 '''
             }
         }
